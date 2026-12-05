@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This project is a 1-bit full adder made from combinational logic (2 XOR gates, 2 AND gates and 1 OR gate). It adds three 1-bit inputs: A (ui[0]), B (ui[1]) and Carry-in (ui[2]). The first XOR gate gives A XOR B, and the second XOR gate combines that with Carry-in to give Sum = A XOR B XOR Cin on uo[2]. The two AND gates give A AND B and (A XOR B) AND Cin, and the OR gate combines them to give Carry-out on uo[3]. The carry-out can be connected to the carry-in of another full adder to add multi-bit numbers.
 
 ## How to test
 
-Explain how to use your project
+Start the simulation and use DIP switches 1, 2 and 3 to set A, B and Carry-in. The red LED shows Sum and the green LED shows Carry-out. Step through all 8 input combinations and compare with the truth table: for example A=1, B=0, Cin=1 gives Sum=0 and Carry-out=1, and A=1, B=1, Cin=1 gives Sum=1 and Carry-out=1.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Three switches for the A, B and Carry-in inputs and two LEDs for the Sum and Carry-out outputs.
